@@ -83,6 +83,13 @@ nav {
   max-width: 640px;
   margin: 0 auto 25px;
 }
+</section>
+
+<div class="quote-banner">
+  <blockquote>"You change nothing, nothing will be changed."</blockquote>
+  <span>— Freedom Physical Academy, Indore</span>
+</div>
+
 
 /* Academy Quote Banner */
 .quote-banner {
