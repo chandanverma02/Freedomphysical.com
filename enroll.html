@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enroll Now | Freedom Physical Academy Indore</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .section-title {
+      color: #facc15;
+      font-size: 16px;
+      margin: 15px 0 10px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #334155;
+    }
+
+    .section-title:first-child {
+      margin-top: 0;
+    }
+
+    .row {
+      display: flex;
+      gap: 12px;
+    }
+
+    .row > div {
+      flex: 1;
+    }
+
+    .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .checkbox-group label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #0f172a;
+      padding: 7px 10px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      cursor: pointer;
+      margin-bottom: 0;
+      font-size: 13px;
+    }
+
+    .checkbox-group input {
+      width: auto;
+      margin: 0;
+    }
+
+    .fee-box {
+      background: #0f172a;
+      border: 1px dashed #facc15;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 13px;
+      color: #e2e8f0;
+    }
+
+    .fee-box strong {
+      color: #facc15;
+    }
+
+    @media (max-width: 480px) {
+      .row {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Freedom Physical Academy</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="results.html">Results</a>
+      <a href="join.html">Join / Login</a>
+      <a href="enroll.html" class="active">Enroll Now</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2 class="section-heading">Student Enrollment Form</h2>
+
+    <div class="form-card">
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+        <div class="section-title">1. Personal Details</div>
+
+        <label for="fullname">Full Name *</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Student ka poora naam" required>
+
+        <div class="row">
+          <div>
+            <label for="phone">Mobile / WhatsApp *</label>
+            <input type="tel" id="phone" name="phone" placeholder="10 digit number" required>
+          </div>
+          <div>
+            <label for="age">Age *</label>
+            <input type="number" id="age" name="age" placeholder="e.g. 21" min="15" max="40" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="gender">Gender *</label>
+            <select id="gender" name="gender" required>
+              <option value="">-- Select --</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+            </select>
+          </div>
+          <div>
+            <label for="city">City / Village *</label>
+            <input type="text" id="city" name="city" placeholder="e.g. Indore" required>
+          </div>
+        </div>
+
+        <div class="section-title">2. Training & Batch Details</div>
+
+        <label for="exam">Target Exam *</label>
+        <select id="exam" name="exam" required>
+          <option value="">-- Select Exam --</option>
+          <option value="MP Police Constable">MP Police Constable</option>
+          <option value="MP SI">MP SI</option>
+          <option value="Army Agniveer">Army Agniveer</option>
+          <option value="SSC GD">SSC GD</option>
+          <option value="RPF / Other Defence">RPF / Other Defence</option>
+        </select>
+
+        <label>Events you need focus on:</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="events[]" value="800m/1600m Running"> Running</label>
+          <label><input type="checkbox" name="events[]" value="Long Jump"> Long Jump</label>
+          <label><input type="checkbox" name="events[]" value="Shot Put"> Shot Put</label>
+          <label><input type="checkbox" name="events[]" value="Pull-ups/Push-ups"> Strength</label>
+        </div>
+
+        <div class="row">
+          <div>
+            <label for="batch">Preferred Batch *</label>
+            <select id="batch" name="batch" required>
+              <option value="Morning (5:30 AM)">Morning (5:30 AM)</option>
+              <option value="Evening (5:00 PM)">Evening (5:00 PM)</option>
+            </select>
+          </div>
+          <div>
+            <label for="plan">Enrollment Plan *</label>
+            <select id="plan" name="plan" required>
+              <option value="Monthly Batch">Monthly Batch</option>
+              <option value="3 Months Target Batch">3 Months Target Batch</option>
+              <option value="Target Exam Batch">Target Exam Batch</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="notes">Medical / Injury Note (Optional)</label>
+        <textarea id="notes" name="notes" placeholder="Agar koi purani injury ya medical issue ho to likhein..."></textarea>
+
+        <div class="fee-box">
+          <strong>Note:</strong> Form submit karne ke baad Coach <strong>Arjun Jat</strong> ya team aapse WhatsApp/Call par fee details aur ground reporting time share karegi.
+        </div>
+
+        <button type="submit" class="btn btn-primary full-btn">Submit Enrollment Form</button>
+        <a href="https://wa.me/919876543210?text=Hello%20Coach,%20maine%20Freedom%20Physical%20Academy%20ka%20enrollment%20form%20dekha%20hai.%20Mujhe%20admission%20lena%20hai." class="btn btn-whatsapp full-btn" target="_blank">Confirm Directly on WhatsApp</a>
+
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Freedom Physical Academy, Indore | Atal Bihari Vajpayee Ground</p>
+  </footer>
+
+</body>
+</html>
