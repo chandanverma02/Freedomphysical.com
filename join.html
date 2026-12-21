@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join / Login | Freedom Physical Academy Indore</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .tabs {
+      display: flex;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #334155;
+    }
+
+    .tab-btn {
+      flex: 1;
+      padding: 12px;
+      background: none;
+      border: none;
+      color: #94a3b8;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      color: #facc15;
+      border-bottom: 3px solid #facc15;
+    }
+
+    .form-box {
+      display: none;
+    }
+
+    .form-box.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Freedom Physical Academy</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="results.html">Results</a>
+      <a href="join.html" class="active">Join / Login</a>
+      <a href="enroll.html">Enroll Now</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2 class="section-heading">Join Free Trial or Student Login</h2>
+
+    <div class="form-card">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="openTab('join', event)">Join Now</button>
+        <button class="tab-btn" onclick="openTab('login', event)">Student Login</button>
+      </div>
+
+      <!-- Join Now Form -->
+      <form id="join" class="form-box active" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" name="name" placeholder="Apna naam likhein" required>
+
+        <label for="phone">Mobile / WhatsApp Number *</label>
+        <input type="tel" id="phone" name="phone" placeholder="10 digit number" required>
+
+        <label for="exam">Target Exam *</label>
+        <select id="exam" name="exam" required>
+          <option value="">-- Select Exam --</option>
+          <option value="MP Police Constable">MP Police Constable</option>
+          <option value="MP SI">MP SI</option>
+          <option value="Army Agniveer">Army Agniveer</option>
+          <option value="SSC GD / RPF">SSC GD / RPF</option>
+        </select>
+
+        <label for="batch">Preferred Batch</label>
+        <select id="batch" name="batch">
+          <option value="Morning (5:30 AM)">Morning Batch (5:30 AM)</option>
+          <option value="Evening (5:00 PM)">Evening Batch (5:00 PM)</option>
+        </select>
+
+        <button type="submit" class="btn btn-primary full-btn">Register for Free Trial</button>
+        <a href="https://wa.me/919876543210?text=Hello%20Coach,%20mujhe%20Freedom%20Physical%20Academy%20Indore%20mein%20free%20trial%20lena%20hai." class="btn btn-whatsapp full-btn" target="_blank">Chat on WhatsApp</a>
+      </form>
+
+      <!-- Student Login Form -->
+      <form id="login" class="form-box" onsubmit="loginDemo(event)">
+        <label for="studentId">Mobile Number or Student ID *</label>
+        <input type="text" id="studentId" placeholder="e.g. FPA101" required>
+
+        <label for="password">Password *</label>
+        <input type="password" id="password" placeholder="Enter Password" required>
+
+        <button type="submit" class="btn btn-primary full-btn">Login</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Freedom Physical Academy, Indore | Atal Bihari Vajpayee Ground</p>
+  </footer>
+
+  <script>
+    function openTab(tabName, e) {
+      document.querySelectorAll('.form-box').forEach(form => form.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.getElementById(tabName).classList.add('active');
+      e.target.classList.add('active');
+    }
+
+    function loginDemo(e) {
+      e.preventDefault();
+      alert("Login feature jald hi database se connect hoga! Abhi enquiry ke liye Join Now tab use karein.");
+    }
+  </script>
+
+</body>
+</html>
